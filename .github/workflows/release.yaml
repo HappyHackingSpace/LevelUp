@@ -36,7 +36,7 @@ jobs:
         id: get_version
         run: |
           VERSION=$(grep -m1 'version = ' pyproject.toml | sed 's/version = "\(.*\)"/\1/')
-          echo "VERSION=$VERSION" >> $GITHUB_ENV
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
           echo "Package version: $VERSION"
 
       - name: Build package
