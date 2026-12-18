@@ -1,5 +1,7 @@
 # LevelUp
 
+English · [Kurmancî](README.kmr.md)
+
 ## Description
 
 LevelUp is a professional resume analysis platform that evaluates CVs with advanced language models.
