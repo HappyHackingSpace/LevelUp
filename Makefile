@@ -1,4 +1,4 @@
-.PHONY: install format lint clean test pytest mypy docs docs-serve
+.PHONY: install format lint clean test pytest mypy security docs docs-serve
 
 install:
 	uv sync
@@ -11,6 +11,9 @@ lint:
 
 mypy:
 	uv run mypy ./levelup/
+
+security:
+	uv run bandit -r ./levelup/
 
 clean:
 	rm -rf build/
